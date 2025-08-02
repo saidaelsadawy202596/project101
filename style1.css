@@ -1,0 +1,73 @@
+body{
+    text-align: center;
+    background-image:url("image2.png") ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+}
+h2{
+    color: white;
+      
+}
+header {
+    background-color: green;
+    border: 100px;
+    padding: 10px;
+    margin: 100px;
+
+}
+h1{
+    font-size:50px ;
+    color: white;
+}
+.div1{
+    border: solid  1px green;
+    background-image: url("img_life.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    margin: 100px;
+    font-weight: bold;
+}
+.part3 {
+    margin: 100px;
+    border: solid  1px green;
+    background-image: url(image.png);
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+}
+.part3 ul li {
+    margin: auto  ;
+    padding: 10px;
+   list-style-position: inside;
+    border :0.5px green solid ;
+    background-color: rgb(156, 198, 166);
+    border-radius: 10px;
+    margin:  auto;
+    width: 70%;
+    height: auto;
+   padding: 5px; 
+
+     
+}   
+
+ 
+
+.part4  {
+    margin: 100px ;
+    border: solid  1px green;
+    background-image: url("train.png"); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+ 
